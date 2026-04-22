@@ -1,0 +1,34 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/editMovieTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Название фильма" />
+
+    <EditText
+        android:id="@+id/editMovieGenre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Жанр"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/editMovieRating"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Рейтинг (напр. 8.5)"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/editMoviePoster"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ссылка на постер"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

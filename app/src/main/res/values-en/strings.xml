@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KinoKassa</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button_login">Log In</string>
+    <string name="login_button_register">No account? Register</string>
+
+    <string name="main_name">Movies</string>
+
+    <string name="logged_in_as">Logged in as:\n%1$s</string>
+    <string name="log_out">Log out</string>
+    <string name="ticket_history">Ticket history</string>
+    <string name="seats_label">Seats: %1$s</string>
+
+    <string name="session_choose">Session selection</string>
+    <string name="genre_label">Genre: %1$s</string>
+    <string name="rating_label">Rating: %1$s</string>
+    <string name="buy_ticket">Buy ticket</string>
+
+    <string name="seat_choose">Seat selection</string>
+    <string name="screen">SCREEN</string>
+    <string name="free"> Free</string>
+    <string name="selected"> Selected</string>
+    <string name="engaged"> Occupied</string>
+    <string name="you_choose">You have chosen: </string>
+    <string name="next">Next</string>
+
+    <string name="payment">Payment</string>
+    <string name="card_number">Card number</string>
+    <string name="owner">Name of owner</string>
+    <string name="pay">Pay</string>
+
+    <string name="ticket">E-ticket</string>
+    <string name="to_main">Home</string>
+</resources>

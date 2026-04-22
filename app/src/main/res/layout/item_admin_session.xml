@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/textSessionInfo"
+        android:text="Дата • Время • Зал"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/textSessionFormat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Формат" />
+
+    <TextView
+        android:id="@+id/textSessionPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Цена"
+        android:layout_marginBottom="8dp"/>
+
+    <ImageButton
+        android:id="@+id/buttonDeleteSession"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_menu_delete"
+        android:contentDescription="Удалить"
+        android:background="?attr/selectableItemBackgroundBorderless"/>
+</LinearLayout>

@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">КиноКасса</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Пароль</string>
+    <string name="login_button_login">Войти</string>
+    <string name="login_button_register">Нет аккаунта? Регистрация</string>
+
+    <string name="main_name">Фильмы</string>
+
+    <string name="logged_in_as">Вы вошли как:\n%1$s</string>
+    <string name="log_out">Выйти из аккаунта</string>
+    <string name="ticket_history">История билетов</string>
+    <string name="seats_label">Места: %1$s</string>
+
+    <string name="session_choose">Выбор сеанса</string>
+    <string name="genre_label">Жанр: %1$s</string>
+    <string name="rating_label">Рейтниг: %1$s</string>
+    <string name="buy_ticket">Купить билет</string>
+
+    <string name="seat_choose">Выбор мест</string>
+    <string name="screen">ЭКРАН</string>
+    <string name="free"> Свободно</string>
+    <string name="selected"> Выбрано</string>
+    <string name="engaged"> Занято</string>
+    <string name="you_choose">Вы выбрали: </string>
+    <string name="next">Далее</string>
+
+    <string name="payment">Оплата</string>
+    <string name="card_number">Номер карты</string>
+    <string name="owner">Имя владельца</string>
+    <string name="pay">Оплатить</string>
+
+    <string name="ticket">Электронный билет</string>
+    <string name="to_main">На главную</string>
+
+
+
+</resources>

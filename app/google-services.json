@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "151207288240",
+    "firebase_url": "https://kinokassa-3b94e-default-rtdb.firebaseio.com",
+    "project_id": "kinokassa-3b94e",
+    "storage_bucket": "kinokassa-3b94e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151207288240:android:3a5a40e3ea5597c27c4a75",
+        "android_client_info": {
+          "package_name": "com.example.kinokassa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPB4XQsmCu6llgbSGwm1JXqnqn4t83Etg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
